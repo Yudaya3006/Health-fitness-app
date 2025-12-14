@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Your AI Plan</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; max-width: 700px; margin: auto; padding: 20px; background: #e9ecef; text-align: center; }
+        .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-bottom: 15px; }
+        .card { background: white; padding: 20px; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+        h1 { color: #2c3e50; }
+        h2 { margin: 5px 0; font-size: 24px; }
+        .highlight { color: #007bff; }
+        .danger { color: #dc3545; }
+        .success { color: #28a745; }
+    </style>
+</head>
+<body>
+    <h1>✅ Your Personalized Plan</h1>
+    
+    <div class="grid">
+        <div class="card">
+            <h3>BMI Score</h3>
+            <h2 class="danger">{{ bmi }}</h2>
+        </div>
+        <div class="card">
+            <h3>Daily Calories</h3>
+            <h2 class="danger">{{ calories }} kcal</h2>
+        </div>
+    </div>
+
+    <div class="grid">
+        <div class="card">
+            <h3>💧 Water Intake</h3>
+            <h2 class="highlight">{{ water }} Liters</h2>
+        </div>
+        <div class="card">
+            <h3>📉 Predicted Weight</h3>
+            <h2 class="highlight">{{ future_weight }} kg</h2>
+            <small>(Next Week)</small>
+        </div>
+    </div>
+
+    <div class="card" style="margin-bottom: 15px;">
+        <h3>🏋️ Recommended Workout</h3>
+        <h2 class="success">{{ workout }}</h2>
+    </div>
+
+    <div class="card" style="border-left: 5px solid #28a745;">
+        <h3>🥗 Recommended Diet Plan</h3>
+        <p style="font-size: 18px; font-weight: bold; color: #555;">{{ diet }}</p>
+    </div>
+
+    <br>
+    <a href="/" style="display: inline-block; padding: 10px 20px; background: #6c757d; color: white; text-decoration: none; border-radius: 5px;">← Start Over</a>
+</body>
+</html>
